@@ -2,6 +2,8 @@
 # Run all test cases: python stpunittests.py (where stpunittests.py is the name of the .py file that contains these unit tests)
 # Run a specific test case: python stpunittests.py <unit test class>.<test case name> (for example: python stpunittests.py Tests.test_click_radio_buttons)
 
+# Remember to update standalone chromedriver.exe after updating chromdriver-win64 and old-chrome-driver folders
+
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.chrome.service import Service
