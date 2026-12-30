@@ -24,6 +24,8 @@ class TestUnitTesting(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 
+#Chromedriver win64 159.0.8154.112
+
 # Open the browser on http://localhost:8000
 #stpunittests.launch_browser()
 
